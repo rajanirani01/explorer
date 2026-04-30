@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explorer Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <div class="dashboard-shell">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark"></span>
+          <span class="brand-text">EXPLORER</span>
+        </div>
+        <nav class="nav-links">
+          <a href="#" class="nav-item active">Home</a>
+          <a href="#" class="nav-item">Transactions</a>
+          <a href="#" class="nav-item">Blocks</a>
+        </nav>
+        <button id="themeToggle" class="mode-toggle" type="button" aria-label="Toggle theme" aria-pressed="false">
+          <span class="toggle-track">
+            <span class="toggle-thumb"></span>
+          </span>
+          <span class="mode-label">Dark</span>
+        </button>
+      </header>
+
+      <section class="hero">
+        <h1>EXPLORER</h1>
+        <p>A blockchain explorer and analytics platform for various smart chain. Enabling users to explore blocks, transactions and addresses on supported networks.</p>
+      </section>
+
+      <section class="search-block">
+        <div class="search-card">
+          <div class="search-left">
+            <span class="search-icon"></span>
+            <input type="search" placeholder="Search Token / Blocks / Transactions / Address" aria-label="Search" />
+          </div>
+          <button class="network-button" type="button">
+            <span class="network-chip">ETH</span>
+            <span class="network-arrow"></span>
+          </button>
+        </div>
+      </section>
+
+      <section class="stats-grid">
+        <article class="stat-card">
+          <div class="stat-title">ETH Price</div>
+          <div class="stat-value">$1630.91</div>
+          <div class="stat-meta">0.061301 BTC</div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-title">Latest Block</div>
+          <div class="stat-value">31,742,608</div>
+          <div class="stat-meta">(3.0s)</div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-title">Active Validators</div>
+          <div class="stat-value">17</div>
+        </article>
+        <article class="stat-card chart-card">
+          <div class="stat-title">Transaction History in Past 14 Days</div>
+          <div class="chart-legend">1.75k - 750k</div>
+          <div class="chart-visual" aria-hidden="true">
+            <svg viewBox="0 0 220 80" preserveAspectRatio="none">
+              <path d="M0 50 C30 45 50 10 80 20 C110 35 130 55 160 40 C180 30 200 50 220 38" fill="none" />
+            </svg>
+            <div class="chart-footer">
+              <span>Aug 30</span>
+              <span>Sep 6</span>
+              <span>Sep 13</span>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="tables-grid">
+        <div class="table-card">
+          <div class="table-header">
+            <h2>The latest 5 Blocks</h2>
+          </div>
+          <div class="table-body">
+            <div class="table-row header-row"><span>Block</span><span>Validated</span><span>Block Reward</span></div>
+            <div class="table-row"><span>31,742,608<br><span class="sub-text">12s ago</span></span><span>0xE9...A65F1AAD<br><span class="sub-text">26 Transactions</span></span><span class="badge">0.10413 Eth</span></div>
+            <div class="table-row"><span>31,742,607<br><span class="sub-text">18s ago</span></span><span>0x9f...D7822SS<br><span class="sub-text">29 Transactions</span></span><span class="badge">0.13199 Eth</span></div>
+            <div class="table-row"><span>31,742,606<br><span class="sub-text">22s ago</span></span><span>0x49...74ACDB09<br><span class="sub-text">49 Transactions</span></span><span class="badge">0.15975 Eth</span></div>
+            <div class="table-row"><span>31,742,605<br><span class="sub-text">27s ago</span></span><span>0x67...7ACDT49<br><span class="sub-text">12 Transactions</span></span><span class="badge">0.12043 Eth</span></div>
+            <div class="table-row"><span>31,742,604<br><span class="sub-text">32s ago</span></span><span>0x67...A9120BHJ<br><span class="sub-text">36 Transactions</span></span><span class="badge">0.02413 Eth</span></div>
+          </div>
+          <button class="table-button" type="button">View All Blocks</button>
+        </div>
+
+        <div class="table-card">
+          <div class="table-header">
+            <h2>The latest 5 Transactions</h2>
+          </div>
+          <div class="table-body">
+            <div class="table-row header-row"><span>Txn Hash</span><span>From</span><span>Value</span></div>
+            <div class="table-row"><span>0x9E9...xc51vAD<br><span class="sub-text">12s ago</span></span><span>From 0x78...7eF1CDB <br>To 0x4d...54ec1d4</span><span class="badge">0.12213 Eth</span></div>
+            <div class="table-row"><span>0xA9A...b847GAD<br><span class="sub-text">18s ago</span></span><span>From 0x78...15ZOJ24 <br>To 0x00...37333b21</span><span class="badge">0 Eth</span></div>
+            <div class="table-row"><span>0x7x6...A647GaAD<br><span class="sub-text">22s ago</span></span><span>From 0x2e...78C8F1e <br>To 0x95...45c27d4</span><span class="badge">0.02913 Eth</span></div>
+            <div class="table-row"><span>0x67...9B4JKB0<br><span class="sub-text">27s ago</span></span><span>From 0xa0...f92a772 <br>To 0x23...f2A0CD9</span><span class="badge">0.01498 Eth</span></div>
+            <div class="table-row"><span>0x7x8...A6474A49<br><span class="sub-text">32s ago</span></span><span>From 0xB1...b1e668xx <br>To 0x00...5eAdb4d</span><span class="badge">0 Eth</span></div>
+          </div>
+          <button class="table-button" type="button">View All Transactions</button>
+        </div>
+      </section>
+    </div>
+  </div>
+  <script>
+    const themeToggle = document.getElementById('themeToggle');
+    const modeLabel = themeToggle.querySelector('.mode-label');
+    const savedTheme = localStorage.getItem('explorer-theme');
+    const applyTheme = (theme) => {
+      const isLight = theme === 'light';
+      document.body.classList.toggle('light-theme', isLight);
+      modeLabel.textContent = isLight ? 'Light' : 'Dark';
+      themeToggle.setAttribute('aria-pressed', isLight);
+      localStorage.setItem('explorer-theme', theme);
+    };
+    themeToggle.addEventListener('click', () => {
+      applyTheme(document.body.classList.contains('light-theme') ? 'dark' : 'light');
+    });
+    applyTheme(savedTheme === 'light' ? 'light' : 'dark');
+  </script>
+</body>
+</html>
